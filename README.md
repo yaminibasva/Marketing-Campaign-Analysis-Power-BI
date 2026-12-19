@@ -23,6 +23,7 @@ Key Performance Indicators (KPIs)
 - Total Leads
 - Total Revenue
 - Return on Investment (ROI)
+  
 My Visualizations
 - Revenue Trend Analysis:Tracks revenue performance over time.
 - Channel-wise Revenue Distribution:Compares revenue contribution across marketing channels.
@@ -30,6 +31,7 @@ My Visualizations
 - ROI Analysis:Compares return on investment across channels.
 - Marketing Funnel Analysis:Displays Lead Rate, Click-Through Rate (CTR), and Conversion Rate.
 - Campaign Cost vs Revenue:Analyzes the relationship between campaign expenditure, revenue, and conversions.
+  
 🔍 Interactive Filters
 The dashboard includes interactive slicers for:
 - Marketing Channel
